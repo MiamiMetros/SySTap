@@ -84,7 +84,7 @@ sstp://vpn:vpn@vpn808136125.opengw.net:1772#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI
 sstp://vpn:vpn@vpn561558391.opengw.net:1869#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI%20CORPORATIO%20%2363%20D-E
 sstp://vpn:vpn@vpn857724419.opengw.net:1833#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI%20CORPORATIO%20%2364%20D-E
 sstp://vpn:vpn@vpn341010937.opengw.net:1262#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI%20CORPORATIO%20%2365%20D-E
-sstp://vpn:vpn@vpn981697033.opengw.net:1254#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI%20CORPORATIO%20%2366%20D-E
+sstp://vpn:vpn@vpn981697033.opengw.net:1254#%F0%9F%87%AF%F0%9F%87%B5%20JP%20PacketHub%20%2366%20D-E
 sstp://vpn:vpn@vpn152857105.opengw.net:1924#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI%20CORPORATIO%20%2367%20D-E
 sstp://vpn:vpn@vpn110060260.opengw.net:1571#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI%20CORPORATIO%20%2368%20D-E
 sstp://vpn:vpn@vpn857348997.opengw.net:1544#%F0%9F%87%AF%F0%9F%87%B5%20JP%20KDDI%20CORPORATIO%20%2369%20D-E
@@ -293,7 +293,7 @@ sstp://vpn:vpn@vpn417968628.opengw.net:1286#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Kore
 sstp://vpn:vpn@vpn265457647.opengw.net:1676#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%2353%20D-E
 sstp://vpn:vpn@vpn309937355.opengw.net:995#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%2354%20D-E
 sstp://vpn:vpn@vpn289683841.opengw.net:995#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%2355%20D-E
-sstp://vpn:vpn@vpn281352524.opengw.net:1821#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Cloudflare%20%2356%20D-E
+sstp://vpn:vpn@vpn281352524.opengw.net:1821#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%2356%20D-E
 sstp://vpn:vpn@vpn312291996.opengw.net:995#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%2357%20D-E
 sstp://vpn:vpn@vpn887613862.opengw.net:1524#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Korea%20Telecom%20%2358%20D-E
 sstp://vpn:vpn@vpn884521498.opengw.net:995#%F0%9F%87%B0%F0%9F%87%B7%20KR%20DACOM-PUBNETPLU%20%2359%20D-E
@@ -468,7 +468,7 @@ sstp://vpn:vpn@vpn153810364.opengw.net:1752#%F0%9F%87%BA%F0%9F%87%B8%20US%20Char
 sstp://vpn:vpn@vpn801875041.opengw.net:1382#%F0%9F%87%BA%F0%9F%87%B8%20US%20Cincinnati%20Bell%20%236%20D-E
 sstp://vpn:vpn@vpn650462492.opengw.net:1884#%F0%9F%87%BA%F0%9F%87%B8%20US%20Comcast%20Cable%20C%20%237%20D-E
 sstp://vpn:vpn@vpn915274355.opengw.net:1504#%F0%9F%87%BA%F0%9F%87%B8%20US%20Comcast%20Cable%20C%20%238%20D-E
-sstp://vpn:vpn@vpn179014998.opengw.net:1578#%F0%9F%87%BA%F0%9F%87%B8%20US%20Limestone%20Netwo%20%239%20D-E
+sstp://vpn:vpn@vpn179014998.opengw.net:1578#%F0%9F%87%BA%F0%9F%87%B8%20US%20Charter%20Communi%20%239%20D-E
 sstp://vpn:vpn@vpn568234833.opengw.net:1718#%F0%9F%87%BA%F0%9F%87%B8%20US%20Cox%20Communicati%20%2310%20D-E
 sstp://vpn:vpn@vpn163522777.opengw.net:1570#%F0%9F%87%BA%F0%9F%87%B8%20US%20Pioneer%20Connect%20%2311%20D-E
 sstp://vpn:vpn@vpn435819101.opengw.net:1845#%F0%9F%87%BA%F0%9F%87%B8%20US%20Frontier%20Commun%20%2312%20D-E
